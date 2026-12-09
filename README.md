@@ -6,7 +6,7 @@ Learn essential machine-learning concepts through simple, runnable Python and Ju
 
 # [**Machine Learning Fundamentals**](https://github.com/123bruke/Advanced_ML_tutorial)
 
-This repository contains small Python examples for exploring machine-learning concepts, including image compression with singular value decomposition (SVD), principal component analysis (PCA), softmax classification, gradient checking, and backpropagation.
+This repository contains small Python examples for exploring machine-learning concepts, including image compression with singular value decomposition (SVD), principal component analysis (PCA), softmax, gradient checking, and neural-network training.
 
 ## [**Summary**](https://github.com/123bruke/Advanced_ML_tutorial)
 
@@ -27,6 +27,22 @@ The examples are easy to follow and are suitable for students and beginners who 
 # [**File Project Guide**](https://github.com/123bruke/Advanced_ML_tutorial)
 
 ## [**Notebook Projects**](https://github.com/123bruke/Advanced_ML_tutorial)
+
+### Recent Additions
+
+<details>
+<summary><a href="https://github.com/123bruke/Advanced_ML_tutorial/blob/main/Quantizations.ipynb">Quantizations.ipynb</a></summary>
+
+Demonstrates model quantization concepts, including symmetric INT8/INT4 quantization and dequantization, quantization-error visualization, and PyTorch dynamic quantization and quantization-aware training examples.
+
+</details>
+
+<details>
+<summary><a href="https://github.com/123bruke/Advanced_ML_tutorial/blob/main/mlflow.ipynb">mlflow.ipynb</a></summary>
+
+Builds a football match outcome prediction workflow: collects historical match data, creates form-based features, trains and evaluates XGBoost models, and uses MLflow to track experiments, metrics, and model artifacts.
+
+</details>
 
 ### [Image Generation Testing](https://github.com/123bruke/Advanced_ML_tutorial/blob/main/Image_generation_test.ipynb)
 
