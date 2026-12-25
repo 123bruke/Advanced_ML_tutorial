@@ -164,7 +164,6 @@ Install the required Python packages:
 python -m pip install numpy matplotlib pillow scikit-learn
 ```
 
-The image-compression examples may download an image from the internet. An internet connection is needed unless the code is changed to use a local image.
 
 ---
 
